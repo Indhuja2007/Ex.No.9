@@ -50,7 +50,7 @@ Tools/LLMs for Video Generation:
 4.	Comparison Report: A report highlighting the differences and similarities between the original and generated Videos, along with any adjustments made to the prompt.
 
 
-Copy this content into your GitHub `README.md`. I have followed the sample report format and selected **Autonomous Driving Video Generation** as the scenario.
+
 
 
 ## TOOLS REQUIRED:
